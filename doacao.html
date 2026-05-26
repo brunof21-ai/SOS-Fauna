@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="doacao.css">
+    <title>SOS Fauna - Doação</title>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" style="text-decoration: none;">
+            <button class="button-86" role="button">Voltar</button>
+        </a>
+    </header>
+    <main class="objectives-content">
+        <section class="doacao-container">
+            
+            <div class="doacao-texto">
+                <h2>Sua ajuda salva vidas</h2>
+                <p>Todo o valor arrecadado é destinado diretamente para o financiamento de operações de fiscalização, cuidados veterinários de animais resgatados e manutenção de santuários naturais.</p>
+                
+                <blockquote>
+                    "Proteger a fauna silvestre não é apenas um dever ambiental, é preservar o futuro da nossa biodiversidade."
+                </blockquote>
+            </div>
+
+            <div class="doacao-painel">
+                <h3>Escolha o valor da contribuição</h3>
+                
+                <div class="valores-grid">
+                    <button class="valor-btn" onclick="selecionarValor(this, 20)">R$ 20</button>
+                    <button class="valor-btn active" onclick="selecionarValor(this, 50)">R$ 50</button>
+                    <button class="valor-btn" onclick="selecionarValor(this, 100)">R$ 100</button>
+                </div>
+
+                <div class="form-group mt-3">
+                    <label for="valor-outro">Outro Valor (R$)</label>
+                    <input class="valor-outro" type="number" id="valor-outro" placeholder="Digite um valor" min="5" oninput="limparBotoes()">
+                </div>
+
+                <hr>
+
+                <h3>Forma de Pagamento</h3>
+                <div class="metodo-pagamento">
+                    <label class="metodo-opcao">
+                        <input type="radio" name="pagamento" value="pix" checked>
+                        <span><i class="fa-brands fa-pix"></i> Pix</span>
+                    </label>
+                    <label class="metodo-opcao">
+                        <input type="radio" name="pagamento" value="cartao">
+                        <span><i class="fa-solid fa-credit-card"></i> Cartão</span>
+                    </label>
+                </div>
+
+                <button class="btn-doar" onclick="simularDoacao()">Confirmar Doação</button>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <span class="footer-copyright-text">Todos os direitos reservados ® SOS FAUNA 2026 | Developed by:
+            GrupoUchis</span>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        let valorSelecionado = 50;
+
+        function selecionarValor(elemento, valor) {
+            document.querySelectorAll('.valor-btn').forEach(btn => btn.classList.remove('active'));
+            elemento.classList.add('active');
+            document.getElementById('valor-outro').value = '';
+            valorSelecionado = valor;
+        }
+
+        function limparBotoes() {
+            document.querySelectorAll('.valor-btn').forEach(btn => btn.classList.remove('active'));
+            let valorInput = document.getElementById('valor-outro').value;
+            valorSelecionado = valorInput ? parseFloat(valorInput) : 0;
+        }
+
+        function simularDoacao() {
+            if (valorSelecionado <= 0 || isNaN(valorSelecionado)) {
+                alert("Por favor, selecione ou digite um valor válido para a doação.");
+                return;
+            }
+            alert(`Obrigado pelo apoio! Esta é uma simulação de doação no valor de R$ ${valorSelecionado}.`);
+        }
+    </script>
+</body>
+
+</html>

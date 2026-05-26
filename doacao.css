@@ -1,0 +1,242 @@
+body {
+    background: #363838;
+    background: linear-gradient(144deg, rgba(54, 56, 56, 1) 0%, rgba(30, 45, 46, 1) 34%, rgba(53, 96, 110, 1) 74%);
+    background-size: 400% 400%;
+    margin: 0;
+    padding: 0;
+    animation: animarGradiente 15s ease infinite;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.objectives-content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 2rem;
+}
+
+.doacao-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+    max-width: 1100px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 2.5rem;
+    border-radius: 15px 60px 15px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 4px 15px;
+    border-style: double;
+    border-width: 8px;
+}
+
+.doacao-texto {
+    flex: 1;
+}
+
+.doacao-texto h2 {
+    font-size: 32px;
+    color: #1e2d2e;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+.doacao-texto p {
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.6;
+}
+
+.doacao-texto blockquote {
+    font-style: italic;
+    color: #35606e;
+    border-left: 4px solid #35606e;
+    padding-left: 1rem;
+    margin-top: 2rem;
+}
+
+.doacao-painel {
+    flex: 1;
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 12px 40px 12px;
+    border: 1px solid #e0e0e0;
+    border-style: double;
+    border-width: 6px;
+}
+
+.doacao-painel h3 {
+    font-size: 18px;
+    color: #1e2d2e;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+:placeholder-shown{
+    border-radius: 8px;
+    width: 30%;
+}
+
+.valores-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.valor-btn {
+    background-color: #ffffff;
+    border: 2px solid #35606e;
+    color: #1e2d2e;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-radius: 20rem;
+}
+
+.valor-btn:hover, .valor-btn.active {
+    background-color: #1e2d2e;
+    color: #ffffff;
+    border-radius: 20rem;
+}
+
+.metodo-pagamento {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.metodo-opcao {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: bold;
+    color: #333333;
+    cursor: pointer;
+}
+
+.btn-doar {
+    width: 90px;
+}
+
+.button-86 {
+    width: 80px;
+}
+
+.btn-doar,
+.button-86 {
+    all: unset;
+    height: 24px;
+    font-size: 14px;
+    background: transparent;
+    border: none;
+    position: relative;
+    color: #ffffff;
+    cursor: pointer;
+    z-index: 1;
+    padding: 6px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    margin: 10px;
+}
+
+.btn-doar::after,
+.btn-doar::before,
+.button-86::after,
+.button-86::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: -99999;
+    transition: all .4s;
+}
+
+.btn-doar::before,
+.button-86::before {
+    transform: translate(0%, 0%);
+    width: 100%;
+    height: 100%;
+    background: #151518;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+
+.btn-doar::after,
+.button-86::after {
+    transform: translate(6px, 6px);
+    width: 28px;
+    height: 28px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-radius: 50px;
+}
+
+.btn-doar:hover::before,
+.button-86:hover::before {
+    transform: translate(5%, 20%);
+    width: 110%;
+    height: 110%;
+    background: #232329;
+}
+
+.btn-doar:hover::after,
+.button-86:hover::after {
+    border-radius: 10px;
+    transform: translate(0, 0);
+    width: 100%;
+    height: 100%;
+}
+
+
+.btn-doar:active::after,
+.button-86:active::after {
+    transition: 0s;
+    transform: translate(0, 5%);
+}
+
+.btn-doar:focus,
+.button-86:focus {
+    outline: none;
+}
+
+.btn-doar:focus-visible,
+.button-86:focus-visible {
+    outline: 2px solid #ffffff;
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.95);
+    color: black;
+    padding: 12px 0;
+    margin: 0 10rem 0 10rem;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    box-shadow: black 1px 1px 7px;
+    border-style: double;
+    border-width: 8px;
+    border-bottom-style: none;
+}
+
+@media (max-width: 992px) {
+    .doacao-container {
+        flex-direction: column;
+        padding: 2rem;
+        gap: 2rem;
+    }
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="contato.css">
+    <title>SOS Fauna - Contato</title>
+</head>
+
+<body>
+    <header>
+        <div class="Logotipo">
+            <img class="logo"
+                src="https://images.vexels.com/media/users/3/232987/isolated/preview/b3491ee98b3657bd806ae43861b6fbd8-curso-de-passaro-tropical-de-tucano.png"
+                alt="SOSFauna">
+        </div>
+        <h1 class="nome-site">SOS Fauna</h1>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="objetivos.html">Objetivos</a></li>
+                <li><a href="desafios.html">Desafios</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+        <a href="doacao.html" style="text-decoration: none;">
+            <button class="button-86" role="button">Doação</button>
+        </a>
+    </header>
+
+    <main class="objectives-content">
+        <section class="contato-container">
+
+            <div class="contato-info">
+                <h2>Fale Conosco</h2>
+                <p>Tem alguma dúvida, deseja fazer uma parceria ou quer entender melhor o nosso trabalho de proteção à
+                    fauna? Entre em contato com a nossa equipe corporativa ou institucional.</p>
+
+                <div class="info-links">
+                    <div class="info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>sosfauna@gmail.com</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+55 11 98323-7449</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Parque do Engenho - São Paulo/SP <br>CEP: 05892-360</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contato-formulario">
+                <form action="#" method="POST" id="form-contato">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Digite seu nome">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required placeholder="Digite seu melhor e-mail">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required
+                            placeholder="Como podemos ajudar?"></textarea>
+                    </div>
+
+                    <button type="submit" class="button-86 btn-enviar">Enviar Mensagem</button>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <span class="footer-copyright-text">Todos os direitos reservados ® SOS FAUNA 2026 | Developed by:
+            GrupoUchis</span>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+
+    <script>
+        document.getElementById('form-contato').addEventListener('submit', function(event) {
+            event.preventDefault(); // Impede o recarregamento imediato da página para que o alerta apareça
+            alert('Mensagem enviada com sucesso!');
+            this.reset(); // Limpa os campos do formulário após o envio
+        });
+    </script>
+</body>
+
+</html>
